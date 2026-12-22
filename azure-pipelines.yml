@@ -8,7 +8,7 @@ steps:
   - task: MavenAuthenticate@0
     inputs:
       mavenServiceConnection: 'YourMavenServiceConnection'
-      mavenPomFile: 'path/to/your/pom.xml'
+      mavenPomFile: 'demo/pom.xml'
       options: '-Xmx3072m'
  
   - task: Maven@3
